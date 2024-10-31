@@ -1,1 +1,1 @@
-Welcome to the utils wiki!
+* 유용한 팁들 [☞](https://github.com/andold/utils/wiki/%EC%9C%A0%EC%9A%A9%ED%95%9C-%ED%8C%81%EB%93%A4)
