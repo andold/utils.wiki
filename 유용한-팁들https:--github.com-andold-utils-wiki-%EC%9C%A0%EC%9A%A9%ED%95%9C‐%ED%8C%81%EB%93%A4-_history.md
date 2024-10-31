@@ -1,8 +1,8 @@
 # 데이터베이스 선정
-- DB-Engines Ranking - Trend Popularity [=>](https://db-engines.com/en/ranking_trend)
+- DB-Engines Ranking - Trend Popularity [☞](https://db-engines.com/en/ranking_trend)
 
 # postgresql 다운로드 설치
-- Linux downloads (Debian) [=>](https://www.postgresql.org/download/linux/debian/)
+- Linux downloads (Debian) [☞](https://www.postgresql.org/download/linux/debian/)
 
 # Network Usage Monitoring in Linux using Java 
 - /proc/net/dev [☞](https://stackoverflow.com/questions/10471767/network-usage-monitoring-in-linux-using-java)
