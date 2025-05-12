@@ -9,15 +9,11 @@ sudo umount [mount한 디렉터리]
 sudo vi /etc/fstab
 ```
 
-
-
 ```
 # linux mount
 - Linux 명령어 - 삼바(Samba) 서버 접속 클라이언트 - Linux [☞](https://server-talk.tistory.com/463)
 - How do I use a credential file for CIFS in /etc/fstab? [☞](https://askubuntu.com/questions/1119819/how-do-i-use-a-credential-file-for-cifs-in-etc-fstab)
 ```
-
-
 
 ```bash
 sudo apt-get -y install smbclient
